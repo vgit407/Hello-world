@@ -1,1 +1,0 @@
-This is a smaple file to test multiline commit message

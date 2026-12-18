@@ -1,4 +1,0 @@
-#This is a sample python file 
-print(" Welcome to Git practicing world")
-print("This is the second print line")
-
